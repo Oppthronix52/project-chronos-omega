@@ -1,0 +1,18 @@
+{
+  "artifact_id": "CHRONOS-OMEGA-20261228-001",
+  "experiment_id": "CHRONOS-EXP-001",
+  "submission_timestamp_utc": null,
+  "event": "Super Bowl LXI",
+  "winning_team": null,
+  "losing_team": null,
+  "winning_score": null,
+  "losing_score": null,
+  "halftime_score": null,
+  "most_valuable_player": null,
+  "overtime": null,
+  "final_scoring_play": null,
+  "first_scoring_play": null,
+  "information_source": null,
+  "physical_mechanism": null,
+  "verification_method": null
+}
